@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "71798209451",
+    "project_id": "smartroommonitor-27b95",
+    "storage_bucket": "smartroommonitor-27b95.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:71798209451:android:e9d577f01afc8883b2b0ee",
+        "android_client_info": {
+          "package_name": "com.example.smart_room_monitor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEVMuC8bo1jcYNTYuKVAcjd_AwLN0XDsg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
